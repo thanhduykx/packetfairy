@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Downloaded at runtime (IEEE OUI list cache — re-downloaded on first scan)
+packetfairy/assets/oui.csv
+
+# Generated CA private key — regenerate per deployment, do not publish
+packetfairy/certs/
+
+# OS junk
+Thumbs.db
+.DS_Store
