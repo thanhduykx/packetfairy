@@ -96,3 +96,11 @@ packetfairy/
 - Giả định HTTP response header nằm trọn trong 1 segment (chuẩn thực tế); response `Transfer-Encoding: chunked` được bỏ qua.
 - Wi-Fi captive/AP client-isolation có thể chặn ARP spoof (dùng router nhà thường thì OK).
 - Windows Defender có thể hỏi xác nhận driver WinDivert lần đầu chạy.
+
+
+<!-- thanhduykx-authorship -->
+## Authorship & Copyright
+
+**Thanh Duy-Steve Author** · [@thanhduykx](https://github.com/thanhduykx)
+
+Attribution and copyright information for original contributions is available in [AUTHORSHIP.md](AUTHORSHIP.md).
