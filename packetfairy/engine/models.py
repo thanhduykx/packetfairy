@@ -1,3 +1,4 @@
+# Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 """Domain models for PacketFairy."""
 from dataclasses import dataclass, field
 

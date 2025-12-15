@@ -1,3 +1,4 @@
+# Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 """PacketFairy — MITM "phép thuật" cho LAN (Windows).
 
 Usage (Run as Administrator):

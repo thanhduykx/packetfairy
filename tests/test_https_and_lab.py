@@ -1,3 +1,4 @@
+# Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 """End-to-end tests for fake-cert HTTPS MITM, generated meme asset, and security-lab manifest."""
 from __future__ import annotations
 

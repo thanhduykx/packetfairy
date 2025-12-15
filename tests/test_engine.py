@@ -1,3 +1,4 @@
+# Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 """Unit tests for the parts of PacketFairy that do not need a real LAN."""
 import sys
 import unittest

@@ -1,3 +1,4 @@
+# Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 """Mitmproxy-style fake-cert HTTPS MITM proxy for PacketFairy.
 
 Supports both:

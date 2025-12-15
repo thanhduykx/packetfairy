@@ -1,3 +1,4 @@
+# Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 """PacketFairy orchestrator: ties ARP spoofing, forwarding and the interceptor together."""
 from __future__ import annotations
 

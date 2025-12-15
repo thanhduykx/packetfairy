@@ -1,3 +1,4 @@
+# Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 """IP forwarding control on Windows via netsh.
 
 Forwarded traffic is what WinDivert's NETWORK_FORWARD layer sees, so

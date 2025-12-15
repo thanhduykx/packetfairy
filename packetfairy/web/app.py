@@ -1,3 +1,4 @@
+# Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 """Flask API + dashboard for PacketFairy."""
 from __future__ import annotations
 

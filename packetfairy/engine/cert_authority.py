@@ -1,3 +1,4 @@
+# Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 """On-the-fly X.509 Root CA and per-host leaf certificate minter for HTTPS MITM."""
 from __future__ import annotations
 
