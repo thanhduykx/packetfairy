@@ -1,3 +1,4 @@
+# Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 """Device identification: hostname (reverse DNS / NetBIOS / mDNS) and vendor (MAC OUI)."""
 from __future__ import annotations
 

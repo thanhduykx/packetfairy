@@ -1,3 +1,4 @@
+# Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 """ARP discovery and bidirectional ARP spoofing (Scapy / Npcap)."""
 from __future__ import annotations
 

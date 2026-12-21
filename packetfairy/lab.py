@@ -1,3 +1,4 @@
+# Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 """Security-Lab suite integration manifest for PacketFairy, HandshakeHunter, and TimeMachine-NG."""
 from __future__ import annotations
 

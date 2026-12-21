@@ -1,3 +1,4 @@
+# Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 """The WinDivert interceptor: captures forwarded traffic and casts the spells.
 
 Design notes
